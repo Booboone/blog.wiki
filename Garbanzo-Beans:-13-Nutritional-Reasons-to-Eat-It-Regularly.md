@@ -1,4 +1,4 @@
-Chickpea contains many nutrients ideal to health:  fiber, protein, minerals and vitamins. It is cheap and can be found at most supermarkets, but few people really know its nutritional values and consume it.
+![chickpea](http://www.booboone.com/wp-content/uploads/2016/08/chickpea.jpg)Chickpea contains many nutrients ideal to health:  fiber, protein, minerals and vitamins. It is cheap and can be found at most supermarkets, but few people really know its nutritional values and consume it.
   
 This article invites you to find out a few properties and health benefits of chickpeas, a legume that can be used in a variety of dishes.  Did I mention it is very delicious? 
 Chickpea nutrition facts and health benefits 
